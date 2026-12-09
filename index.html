@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pohon Kehidupan — 3D Anime Realistic (Three.js)</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="canvas-container"></div>
+
+  <div id="loading-overlay">
+    <div class="loader-ring"></div>
+    <p class="loader-text">Menumbuhkan Pohon Kehidupan...</p>
+  </div>
+
+  <div id="hud">
+    <div class="hud-header">
+      <div>
+        <h1>Pohon Kehidupan</h1>
+        <p class="subtitle">Tree of Life · Three.js</p>
+      </div>
+      <button id="toggle-hud" title="Sembunyikan / Tampilkan Panel">✕</button>
+    </div>
+
+    <div class="hud-body" id="hud-body">
+      <div class="control-group">
+        <label>Suasana Cahaya</label>
+        <div class="btn-row" id="mood-buttons">
+          <button data-mood="golden" class="active">Senja Emas</button>
+          <button data-mood="daylight">Siang Cerah</button>
+          <button data-mood="spirit">Malam Roh</button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <label>Sudut Kamera</label>
+        <div class="btn-row" id="cam-buttons">
+          <button data-cam="reference" class="active">Siluet Penuh</button>
+          <button data-cam="under">Bawah Kanopi</button>
+          <button data-cam="roots">Akar &amp; Batang</button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <label for="wind-slider">Angin <span id="wind-val">1.0x</span></label>
+        <input type="range" id="wind-slider" min="0" max="2.5" step="0.1" value="1.0" />
+      </div>
+
+      <div class="control-group">
+        <label for="bloom-slider">Cahaya Anime (Bloom) <span id="bloom-val">0.35</span></label>
+        <input type="range" id="bloom-slider" min="0" max="1.0" step="0.05" value="0.35" />
+      </div>
+
+      <div class="control-group toggle-row">
+        <label for="orbit-toggle">Putar Kamera Otomatis</label>
+        <input type="checkbox" id="orbit-toggle" checked />
+      </div>
+
+      <p class="hint">Seret untuk memutar · Scroll untuk zoom · Klik kanan untuk geser</p>
+    </div>
+  </div>
+
+  <button id="show-hud-btn" class="hidden" title="Buka Kontrol">⚙ Kontrol</button>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
